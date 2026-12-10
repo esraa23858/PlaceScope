@@ -70,5 +70,4 @@ PlaceScope/
 - Compare several restaurants side by side
 - Cache results to reduce API calls
 
-## 👥 Team
-Esraa Hindi 
+
