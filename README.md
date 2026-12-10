@@ -1,29 +1,74 @@
-🍽️ PlaceScope: AI-Powered Restaurant Analysis
+# 🍽️ PlaceScope: AI-Powered Restaurant Analysis
 
-A React web app that pulls real-time restaurant reviews from the Google Places API and uses the Gemini API to run sentiment analysis, producing pros, cons, and recommendations shown in interactive charts.
+A bilingual (**Arabic / English**) web app. Type any restaurant or place name and PlaceScope fetches its live reviews from the **Google Places API**, analyzes them with **Gemini AI**, and returns:
+- Pros and cons
+- Popular dishes
+- Price analysis
+- A recommendation
 
-✨ Features
-🔍 Search for any restaurant by name
-📥 Fetch live reviews through the Google Places API
-🧠 Run AI sentiment analysis with Gemini
-✅ Generate pros, cons, and recommendations automatically
-📊 Show results in interactive charts (Recharts)
-📱 Responsive UI built with Tailwind CSS
-🛠️ Tech Stack
-Layer	Technology
-Frontend	React.js, Tailwind CSS
-Charts	Recharts
-Data	Google Places API
-AI	Gemini API
 
-⚙️ How It Works
-The user enters a restaurant name
-The app fetches its details and reviews from the Google Places API
-The reviews go to Gemini with a structured prompt
-Gemini returns the sentiment, pros, cons, and recommendations
-The results appear as cards and charts
 
-🔮 Future Improvements
-Compare several restaurants side by side
-Support Arabic reviews
-Cache results to reduce API calls
+
+
+## ✨ Features
+- 🔍 Search any restaurant or place by name
+- 📥 Live place data and reviews from the Google Places API
+- 🧠 AI review analysis with Gemini: overall sentiment, pros and cons, recommendation
+- 🍜 Popular dishes extracted from the reviews
+- 💰 Price analysis
+- 📊 Charts with Recharts: star distribution, positive/negative split, category ratings (radar)
+- 🗺️ Map view of the location
+- 🌐 Full Arabic / English interface (i18n)
+- 📱 Responsive design with Tailwind CSS
+
+
+
+## 🛠️ Tech Stack
+| Layer | Technology |
+|---|---|
+| Frontend | React.js, Tailwind CSS, Recharts |
+| Backend | Node.js, Express |
+| Data | Google Places API (New) |
+| AI | Google Gemini API |
+
+## ▶️ How to Run Locally
+
+**1. Backend**
+```bash
+cd AI-Server
+npm install
+```
+Create `AI-Server/.env`:
+```
+PLACES_API_KEY=your_google_places_key
+GEMINI_API_KEY=your_gemini_key
+```
+```bash
+node server.js
+```
+
+**2. Frontend** (in a new terminal, from the project root)
+```bash
+npm install
+npm start
+```
+Open http://localhost:3000
+
+## 📁 Project Structure
+```
+PlaceScope/
+├── AI-Server/          # Express backend (Places + Gemini)
+│   └── server.js
+├── src/
+│   ├── components/     # SearchBar, Results, ChartsSection, ProsAndCons, MapView, ...
+│   ├── services/       # API calls
+│   └── i18n.js         # Arabic / English translations
+└── public/
+```
+
+## 🔮 Future Improvements
+- Compare several restaurants side by side
+- Cache results to reduce API calls
+
+## 👥 Team
+Esraa Hindi 
